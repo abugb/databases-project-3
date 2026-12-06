@@ -15,7 +15,6 @@ def nested_loop_join():
                     if value_a > value_b:
                         count += 1
 
-        # Release this block before loading the next one.
         block_a.clear()
 
     return count
